@@ -1,4 +1,5 @@
 ## Hi there 👋
+Been a while since I was here. I wanna do a lot, mostly math and data. Will update later
 
 <!--
 **Kyouko-Q/Kyouko-Q** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
